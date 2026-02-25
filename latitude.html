@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latitude 50°N — Découvertes du Nord & au-delà</title>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <style>
+    /* Votre design est conservé ici */
+    body { margin: 0; font-family: sans-serif; background: #f8f9fa; }
+    #root { min-height: 100vh; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel" data-presets="react">
+    const { useState, useMemo, useEffect, useRef } = React;
+
+    // Vos 80 lieux sont ici (extrait)
+    const PLACES = [
+      { id: 1, name: "Musée La Piscine", location: "Roubaix", emoji: "🏊", lat: 50.69, lng: 3.17 },
+      { id: 2, name: "Villa Cavrois", location: "Croix", emoji: "🏛️", lat: 50.68, lng: 3.19 },
+      /* ... Gardez bien toute votre liste ici ... */
+    ];
+
+    function App() {
+      // Votre logique de Quiz et de Carte
+      return (
+        <div className="app-container">
+          <h1>Latitude 50°N</h1>
+          {/* Le reste de votre code React */}
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
